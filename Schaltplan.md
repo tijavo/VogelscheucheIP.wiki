@@ -1,4 +1,3 @@
 # Schaltplan für die Sirene
 
-![Schaltplan_page-0001](https://github.com/user-attachments/assets/dc5312c4-631f-40d9-8d8e-a12732304094)
-
+![circuit-diagram_page-0001](https://github.com/user-attachments/assets/192f1e0d-37df-458c-97bd-cbce26589c92)
