@@ -21,8 +21,12 @@ activation_threshold: 3
 PIR_Timeout: 10
 
 # Debug settings
-debug_mode: True
+debug_mode: False
 output_dir: detected_objects
+
+# GPIO settings
+PIR_PIN: 23
+SIRENE_PIN: 24
 ```
 
 ## Erklärung der Einstellungen
@@ -50,3 +54,8 @@ output_dir: detected_objects
 
 - `debug_mode`: Debug Modus aktivieren
 - `output_dir`: Ordner für die Ausgabe der erkannten Objekte
+
+### GPIO settings
+
+- `PIR_PIN`: GPIO Pin für den PIR Sensor
+- `SIRENE_PIN`: GPIO Pin für die Sirene
