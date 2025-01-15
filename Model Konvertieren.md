@@ -42,4 +42,11 @@ torch.onnx.export(
 )
 ```
 
+Ein paar wichtige Hinweise:
+
+- Das Birdnet Modell wird auf einem 250x250 Bild trainiert. Im Tutorial wird das Bild auf 224x224 skaliert. Das muss korrigiert werden.
+
+- Das Modell sollte Optimiert werden, am besten mit einem Datensatz der Sinn macht. Wir haben ein Datensatz von Vögeln benutzt, den wir durch ein Webcrawler Skript bekommen haben.
+
+
 

@@ -2,7 +2,7 @@
 
 ## PIR Sensor
 
-Wenn der PIR Sensor eine Bewegung erkennt, dann wird die Bilderkennung aktiviert.
+Wenn der PIR Sensor eine Bewegung erkennt, dann wird die Bilderkennung für eine eingestellte Zeit aktiviert.
 
 ## Bilderkennung
 
@@ -12,10 +12,10 @@ Wenn die Bilderkennung aktiviert wird, dann wird
 - Objekte im Bild erkannt
 - Objekte klassifiziert
 - Top 3 Klassen von Objekten ermittelt
-- Falls die Klassen 'Heron' (Fischreiher) oder 'crane' (Kranich) sind und die Confidence den Schwellwert überschreitet, dann wird ein Alarm ausgelöst.
+- Falls die Klassen 'Heron' (Fischreiher) oder 'crane' (Kranich) sind und die Confidence den Schwellwert überschreitet, dann bekommt der Alarm-counter +1.
+- Bei jedem Bild wo kein Reiher erkannt wird, bekommt der Alarm-counter -1.
 
-Es werden mehrere Bilder genommen, um sicherzustellen, dass das Objekt nicht nur ein Artefakt ist.
 
 ## Alarm
 
-Der Alarm aktiviert erst ein blinken der LEDs und nach einer gewissen Zeit wird die Sirene abgespielt, falls der Reiher weiterhin entdeckt wird.
+Der Alarm (Sirene) aktiviert sich, wenn der Alarm-counter den eingestellten Schwellwert überschreitet. Default ist der Schwellwert auf 3 eingestellt.
