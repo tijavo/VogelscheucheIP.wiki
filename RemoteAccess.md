@@ -51,7 +51,7 @@ Dafür gibt es auch zahlreiche Tutorials im Internet. [Hier ist eins](https://ma
 
 ### SSH Config
 
-Man kann seine SSH Verbindungen auch in der `~/.ssh/config` Datei speichern.
+Man kann seine SSH Verbindungen auch in der `~/.ssh/config` Datei auf dem lokalem Rechner speichern.
 Das ist sehr praktisch und empfehlenswert.
 
 ```bash
