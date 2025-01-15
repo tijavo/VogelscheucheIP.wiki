@@ -13,4 +13,6 @@
 
 # Arbeitsweise
 
+[[RaspberryPi]]
+
 per [[RemoteAccess]] auf dem Raspberry Pi arbeiten
