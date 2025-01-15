@@ -11,6 +11,8 @@
 
 [[Model benutzen]]
 
+[[Datensatz]]
+
 # Arbeitsweise
 
 [[RaspberryPi]]
