@@ -19,3 +19,9 @@ Wenn die Bilderkennung aktiviert wird, dann wird
 ## Alarm
 
 Der Alarm (Sirene) aktiviert sich, wenn der Alarm-counter den eingestellten Schwellwert überschreitet. Default ist der Schwellwert auf 3 eingestellt.
+
+## Ablaufplan
+Hier ist ein vereinfachter Ablaufplan
+
+![StateMachine](https://github.com/user-attachments/assets/7dc65343-66e6-4d1e-bedb-52bcb3f8f708)
+
